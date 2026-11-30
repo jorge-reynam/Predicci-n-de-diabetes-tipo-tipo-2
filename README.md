@@ -69,9 +69,7 @@ El proyecto se desarrollará mediante las siguientes etapas:
 
 ## Resultados
 
-En esta sección se documentarán los principales hallazgos del análisis exploratorio, el desempeño de los modelos y las conclusiones obtenidas.
 
-*Los resultados se incorporarán una vez finalizado el entrenamiento y la evaluación de los modelos.*
 
 ## Consideraciones y limitaciones
 
@@ -81,6 +79,4 @@ En esta sección se documentarán los principales hallazgos del análisis explor
 - La calidad y representatividad de las conclusiones dependen del diseño muestral, la selección de registros y el tratamiento de los datos.
 - La clasificación de riesgo no debe interpretarse como una predicción de que una persona desarrollará diabetes en el futuro.
 
-## Autor
 
-Proyecto desarrollado como parte de mi formación y práctica en Ciencia de Datos, con enfoque en el análisis de información relacionada con la salud pública en México.
