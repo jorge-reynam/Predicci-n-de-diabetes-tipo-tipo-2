@@ -1,5 +1,7 @@
 # Análisis y clasificación del riesgo de diabetes tipo 2 en población mexicana
 
+Nota: Este proyecto tiene fines académicos y exploratorios; los modelos desarrollados no constituyen herramientas de diagnóstico médico ni de predicción clínica.
+
 ## Descripción del proyecto
 
 Este proyecto de Ciencia de Datos tiene como objetivo analizar indicadores sociodemográficos, antropométricos y bioquímicos de la población mexicana para identificar patrones asociados con diferentes categorías de riesgo de diabetes mellitus tipo 2.
