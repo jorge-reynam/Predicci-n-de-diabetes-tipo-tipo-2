@@ -69,9 +69,8 @@ El proyecto se desarrollará mediante las siguientes etapas:
 
 ## Resultados
 
-En esta sección se documentarán los principales hallazgos del análisis exploratorio, el desempeño de los modelos y las conclusiones obtenidas.
 
-*Los resultados se incorporarán una vez finalizado el entrenamiento y la evaluación de los modelos.*
+Se compararon tres modelos de clasificación: Random Forest, Regresión Logística y Decision Tree. La Regresión Logística obtuvo el mejor equilibrio general (Macro F1: 0.39), mientras que Random Forest alcanzó la mayor exactitud (54.14 %). Los resultados evidenciaron limitaciones relacionadas con el desequilibrio de clases y la cantidad reducida de registros de riesgo moderado.
 
 ## Consideraciones y limitaciones
 
